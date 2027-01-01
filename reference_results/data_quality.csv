@@ -1,0 +1,10 @@
+,dtype,missing_n,missing_pct,unique
+TPSA,float64,0,0.0,227
+SAacc,float64,0,0.0,210
+H_050,int64,0,0.0,11
+MLOGP,float64,0,0.0,405
+RDCHI,float64,0,0.0,342
+GATS1p,float64,0,0.0,403
+nN,int64,0,0.0,9
+C_040,int64,0,0.0,6
+lc50_neglog_mol_l,float64,0,0.0,515

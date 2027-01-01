@@ -1,0 +1,28 @@
+{
+  "project": "02_chemical_safety",
+  "intended_use": "Educational QSAR screening and benchmarking, not chemical-handling or drug-safety decisions.",
+  "data_source": "UCI QSAR aquatic toxicity: https://doi.org/10.24432/C5SG7H (CC BY 4.0)",
+  "metrics": {
+    "selected_model": "gradient_boosting",
+    "train_n": 436,
+    "test_n": 110,
+    "test": {
+      "mae": 0.9684598528111295,
+      "rmse": 1.3455723421018067,
+      "r2": 0.3487095075341048
+    },
+    "baseline_test": {
+      "mae": 1.333763636363636,
+      "rmse": 1.6678771646508135,
+      "r2": -0.0006651162308846104
+    },
+    "test_mae_bootstrap_95_ci": [
+      0.8001635467387783,
+      1.135252881675416
+    ]
+  },
+  "limitations": "Only 546 public measurements; no chemical structures or scaffold split, so analogues may cross partitions. Descriptor-range checks are not a validated applicability domain. Aquatic endpoint only; no human safety conclusion.",
+  "random_seed": 42,
+  "python": "3.12.16",
+  "scikit_learn": "1.8.0"
+}
